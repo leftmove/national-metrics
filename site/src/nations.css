@@ -1,0 +1,111 @@
+.nations .nation-button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3.4rem;
+  column-gap: 0.7rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.32rem 0;
+}
+
+.nations .nation-button .name {
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+
+.nations .nation-button .meta {
+  display: block;
+  color: #5e574e;
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.nations .nation-button[aria-current="true"] .name {
+  font-weight: 600;
+}
+
+.nations .nation-button:hover .name {
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.nations .nation-button .rho {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-size: 0.92rem;
+  text-align: right;
+}
+
+.nations .nation-button .rho.negative {
+  color: #8c3d2c;
+}
+
+.nations .special-end {
+  margin-bottom: 0.35rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid #1a1714;
+}
+
+.nation-key {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3.4rem;
+  column-gap: 0.7rem;
+  margin: 0.2rem 0 0.05rem;
+  color: #5e574e;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nation-key span:last-child {
+  text-align: right;
+  text-transform: none;
+}
+
+.nation-filter {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  margin: 0 0 0.75rem;
+  padding: 0.35rem 0;
+  border: none;
+  border-bottom: 1px solid #1a1714;
+  border-radius: 0;
+  background: #f3efe6;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.nation-filter:focus {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
+.metric-select {
+  max-width: min(24rem, 100%);
+  border: none;
+  border-bottom: 1px solid #1a1714;
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 1.02rem;
+  line-height: 1.3;
+  padding: 0.05rem 1.2rem 0.05rem 0;
+}
+
+.metric-select:focus {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
+.nations .history svg + svg {
+  margin-top: 1.15rem;
+}
+
+.nations .nation-button:focus-visible,
+.nations .metric-select:focus-visible,
+.nations .nation-filter:focus-visible {
+  outline: 1px solid #1a1714;
+  outline-offset: 3px;
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>National metrics</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-row">
+        <p class="kicker">Our World in Data</p>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="%BASE_URL%" aria-current="page">Series</a>
+          <a href="%BASE_URL%correlations/">Correlations</a>
+          <a href="%BASE_URL%correlations/over-time/">Over time</a>
+        </nav>
+      </div>
+      <h1>National metrics</h1>
+      <p class="lede">
+        Every country-year series in this project, read from one file,
+        <span class="filename">national.duckdb</span>.
+      </p>
+    </header>
+    <p id="status" class="status">Opening national.duckdb.</p>
+    <div id="workspace" class="workspace" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

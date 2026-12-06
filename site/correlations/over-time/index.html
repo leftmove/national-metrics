@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Over time · National metrics</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-row">
+        <p class="kicker">Our World in Data</p>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="%BASE_URL%">Series</a>
+          <a href="%BASE_URL%correlations/">Correlations</a>
+          <a href="%BASE_URL%correlations/over-time/" aria-current="page">Over time</a>
+        </nav>
+      </div>
+      <h1>Over time</h1>
+      <p class="lede">
+        GDP per capita and one other series, followed through the years.
+        All countries draws every nation, and the line is their unweighted mean.
+        Advanced economies keeps the countries at least as rich as the poorest member of the G7.
+      </p>
+    </header>
+    <p id="status" class="status">Opening national.duckdb.</p>
+    <div id="workspace" class="workspace correlations nations" hidden></div>
+    <script type="module" src="/src/nations.js"></script>
+  </body>
+</html>

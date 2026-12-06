@@ -1,0 +1,344 @@
+:root {
+  color: #1a1714;
+  background: #f3efe6;
+  font-family: Literata, "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+a {
+  color: inherit;
+}
+
+.masthead,
+.workspace {
+  width: min(76rem, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+.masthead {
+  padding: 2.75rem 0 1.5rem;
+  border-bottom: 1px solid #1a1714;
+}
+
+.kicker,
+.section-label,
+.field span,
+.col-label {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  margin-bottom: 0.8rem;
+}
+
+.masthead-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem 1.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.masthead-row .kicker {
+  margin: 0;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.15rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.site-nav a:focus-visible {
+  outline: 1px solid #1a1714;
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  line-height: 1.02;
+  font-weight: 500;
+}
+
+.lede {
+  max-width: 38rem;
+  margin: 1rem 0 0;
+  font-size: 1.15rem;
+}
+
+.filename {
+  font-style: italic;
+}
+
+.status {
+  width: min(76rem, calc(100% - 3rem));
+  margin: 1rem auto 0;
+  color: #5e574e;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: start;
+  padding: 1.75rem 0 5rem;
+}
+
+.catalog {
+  position: sticky;
+  top: 1.25rem;
+  max-height: calc(100vh - 2.5rem);
+  overflow: auto;
+  padding-right: 0.5rem;
+}
+
+.section-label {
+  margin: 1.35rem 0 0.35rem;
+  color: #5e574e;
+}
+
+.catalog h2:first-child .section-label,
+.section-label:first-child {
+  margin-top: 0;
+}
+
+.metric {
+  display: block;
+  width: 100%;
+  padding: 0.18rem 0;
+  line-height: 1.35;
+}
+
+.metric[aria-current="true"] {
+  font-weight: 600;
+}
+
+.metric .mark {
+  display: block;
+  color: #5e574e;
+  font-size: 0.78rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.reading h2 {
+  margin: 0.15rem 0 0;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.facts,
+.notes,
+.source,
+.hint {
+  max-width: 40rem;
+}
+
+.facts {
+  margin: 0.7rem 0 0;
+  color: #3f3a34;
+}
+
+.notes {
+  margin: 1rem 0 0;
+}
+
+.source {
+  margin: 0.8rem 0 0;
+  color: #5e574e;
+  font-size: 0.95rem;
+}
+
+.source a {
+  font-style: italic;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.field span {
+  color: #5e574e;
+}
+
+.field input {
+  border: none;
+  border-bottom: 1px solid #1a1714;
+  background: transparent;
+  padding: 0.15rem 0;
+  border-radius: 0;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1.05rem;
+  min-width: 14rem;
+}
+
+.field input[type="number"] {
+  min-width: 6.5rem;
+  width: 7rem;
+  appearance: textfield;
+}
+
+.field input[type="number"]::-webkit-outer-spin-button,
+.field input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.field input:focus {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
+.hint {
+  margin: 0.4rem 0 0;
+  color: #5e574e;
+  font-size: 0.95rem;
+}
+
+.chart {
+  margin: 1.5rem 0 0.4rem;
+}
+
+.chart:empty {
+  display: none;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart figcaption {
+  margin-top: 0.35rem;
+  color: #5e574e;
+  font-size: 0.95rem;
+}
+
+table {
+  width: 100%;
+  margin-top: 1.25rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+th {
+  padding: 0 0.75rem 0.4rem 0;
+  border-bottom: 1px solid #1a1714;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+td {
+  padding: 0.38rem 0.75rem 0.38rem 0;
+  border-bottom: 1px solid #ddd6c8;
+  vertical-align: baseline;
+}
+
+th.num,
+td.num {
+  text-align: right;
+  padding-right: 0;
+}
+
+.entity-button {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.pager {
+  display: flex;
+  gap: 1.25rem;
+  align-items: baseline;
+  margin: 1rem 0 0;
+}
+
+.pager button {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pager button:disabled {
+  color: #8a8278;
+  text-decoration: none;
+  cursor: default;
+}
+
+.empty {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 800px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .catalog {
+    position: static;
+    max-height: 16rem;
+    border-bottom: 1px solid #ddd6c8;
+    padding-bottom: 1rem;
+  }
+}

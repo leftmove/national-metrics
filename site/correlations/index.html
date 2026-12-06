@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>With GDP per capita · National metrics</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-row">
+        <p class="kicker">Our World in Data</p>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="%BASE_URL%">Series</a>
+          <a href="%BASE_URL%correlations/" aria-current="page">Correlations</a>
+          <a href="%BASE_URL%correlations/over-time/">Over time</a>
+        </nav>
+      </div>
+      <h1>With GDP per capita</h1>
+      <p class="lede">
+        Every other series in <span class="filename">national.duckdb</span>, set against income.
+        The rank is Spearman’s ρ. The line is a fit on log income.
+        A further cut keeps countries at least as rich as the poorest member of the G7.
+      </p>
+    </header>
+    <p id="status" class="status">Opening national.duckdb.</p>
+    <div id="workspace" class="workspace correlations" hidden></div>
+    <script type="module" src="/src/correlations.js"></script>
+  </body>
+</html>
